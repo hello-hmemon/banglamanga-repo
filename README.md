@@ -42,7 +42,7 @@ If you specifically want to use this independent repository:
 |---|---|
 | Name | Bangla Manga |
 | Language | Bengali (bn) |
-| Version | 1.6.3 |
+| Version | 1.6.4 |
 | Package | `eu.kanade.tachiyomi.extension.bn.banglamanga` |
 | Website | https://www.banglamanga.com |
 
